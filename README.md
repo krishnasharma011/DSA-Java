@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/krishnasharma011/DSA-Java/tree/main/0048-rotate-image/) | Medium |
 | [0051-n-queens](https://github.com/krishnasharma011/DSA-Java/tree/main/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/krishnasharma011/DSA-Java/tree/main/0055-jump-game/) | Medium |
+| [0057-insert-interval](https://github.com/krishnasharma011/DSA-Java/tree/main/0057-insert-interval/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/krishnasharma011/DSA-Java/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/krishnasharma011/DSA-Java/tree/main/0063-unique-paths-ii/) | Medium |
 | [0078-subsets](https://github.com/krishnasharma011/DSA-Java/tree/main/0078-subsets/) | Medium |
