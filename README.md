@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/krishnasharma011/DSA-Java/tree/main/0048-rotate-image/) | Medium |
 | [0051-n-queens](https://github.com/krishnasharma011/DSA-Java/tree/main/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/krishnasharma011/DSA-Java/tree/main/0055-jump-game/) | Medium |
+| [0056-merge-intervals](https://github.com/krishnasharma011/DSA-Java/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/krishnasharma011/DSA-Java/tree/main/0057-insert-interval/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/krishnasharma011/DSA-Java/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/krishnasharma011/DSA-Java/tree/main/0063-unique-paths-ii/) | Medium |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0047-permutations-ii](https://github.com/krishnasharma011/DSA-Java/tree/main/0047-permutations-ii/) | Medium |
+| [0056-merge-intervals](https://github.com/krishnasharma011/DSA-Java/tree/main/0056-merge-intervals/) | Medium |
 | [0354-russian-doll-envelopes](https://github.com/krishnasharma011/DSA-Java/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0368-largest-divisible-subset](https://github.com/krishnasharma011/DSA-Java/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/krishnasharma011/DSA-Java/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -443,5 +445,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0056-merge-intervals](https://github.com/krishnasharma011/DSA-Java/tree/main/0056-merge-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/krishnasharma011/DSA-Java/tree/main/0455-assign-cookies/) | Easy |
 <!---LeetCode Topics End-->
