@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/krishnasharma011/DSA-Java/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/krishnasharma011/DSA-Java/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/krishnasharma011/DSA-Java/tree/main/1594-maximum-non-negative-product-in-a-matrix/) | Medium |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/krishnasharma011/DSA-Java/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2140-solving-questions-with-brainpower](https://github.com/krishnasharma011/DSA-Java/tree/main/2140-solving-questions-with-brainpower/) | Medium |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/krishnasharma011/DSA-Java/tree/main/2684-maximum-number-of-moves-in-a-grid/) | Medium |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/krishnasharma011/DSA-Java/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
@@ -316,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/krishnasharma011/DSA-Java/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/krishnasharma011/DSA-Java/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/krishnasharma011/DSA-Java/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/krishnasharma011/DSA-Java/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/krishnasharma011/DSA-Java/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/krishnasharma011/DSA-Java/tree/main/0210-course-schedule-ii/) | Medium |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/krishnasharma011/DSA-Java/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -442,9 +445,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1631-path-with-minimum-effort](https://github.com/krishnasharma011/DSA-Java/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/krishnasharma011/DSA-Java/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/krishnasharma011/DSA-Java/tree/main/0056-merge-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/krishnasharma011/DSA-Java/tree/main/0455-assign-cookies/) | Easy |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/krishnasharma011/DSA-Java/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 <!---LeetCode Topics End-->
